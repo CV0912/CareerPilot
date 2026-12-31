@@ -1,0 +1,17 @@
+.env
+.tools/
+uv.zip
+.venv/
+*.db*
+__pycache__/
+.pytest_cache/
+*.log
+node_modules/
+dist/
+.vercel/
+.env.*
+!.env.example
+.ruff_cache/
+
+*.pdf
+*.docx

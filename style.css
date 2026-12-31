@@ -1,0 +1,317 @@
+@import "tailwindcss" source(none);
+@source "./main.jsx";
+body {
+  font:
+    15px/1.55 "Segoe UI",
+    sans-serif;
+  color: #163732;
+}
+main,
+.brand,
+button,
+.user,
+header,
+form,
+label,
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+main {
+  height: 100dvh;
+  gap: 0;
+  background: #f6f9f7;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button:hover {
+  color: #09947b;
+}
+aside,
+.workspace,
+.thread {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+aside {
+  background: #103934;
+  color: #e7f6f2;
+  width: 265px;
+  padding: 28px 20px 20px;
+}
+.brand {
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.7px;
+}
+.logo,
+.send,
+.user strong,
+i {
+  display: grid;
+  place-items: center;
+  background: #9cf1ce;
+  color: #104e43;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  flex: none;
+}
+aside button {
+  padding: 11px;
+  border-radius: 10px;
+  width: 100%;
+  text-align: left;
+}
+aside button:hover,
+.active {
+  background: #24514a;
+  color: white;
+}
+.new {
+  background: #adf4d7;
+  color: #113e35;
+  justify-content: center;
+  font-weight: 600;
+  margin: 34px 0;
+}
+small,
+nav p {
+  color: #98b9b3;
+  font-size: 12px;
+}
+aside small {
+  letter-spacing: 1.5px;
+  margin: 0 10px;
+}
+nav {
+  overflow: auto;
+  flex: 1;
+  margin: 15px 0;
+}
+nav p {
+  padding: 0 10px;
+  font-size: 14px;
+}
+.user {
+  border-top: 1px solid #ffffff26;
+  padding-top: 20px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+.user strong {
+  border-radius: 100%;
+  background: #32645b;
+  color: white;
+}
+.workspace {
+  min-width: 0;
+  flex: 1;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #dee7e3;
+  padding: 20px 32px;
+  font-size: 17px;
+  font-weight: 600;
+}
+header span,
+p,
+.cards span,
+label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #627670;
+}
+.scroll {
+  overflow: auto;
+  flex: 1;
+}
+.thread,
+footer,
+.analytics {
+  width: min(800px, 92%);
+  margin: auto;
+}
+.thread {
+  height: auto;
+  min-height: 100%;
+  padding: 26px 0;
+}
+.welcome {
+  text-align: center;
+  margin: auto;
+  width: 100%;
+}
+.welcome svg {
+  margin: auto;
+}
+h1 {
+  font-weight: 650;
+  letter-spacing: -1.6px;
+  font-size: clamp(30px, 4vw, 42px);
+}
+.welcome p {
+  font-size: 16px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 36px auto 0;
+}
+.cards button,
+section,
+.bubble,
+form,
+.analytics details {
+  background: white;
+  border: 1px solid #dce7e2;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 3px 6px #133c2905;
+}
+.cards button {
+  position: relative;
+  text-align: left;
+  display: block;
+}
+.cards button:hover {
+  border-color: #69bdab;
+  transform: translateY(-2px);
+}
+.cards button > svg {
+  position: absolute;
+  right: 18px;
+  top: 22px;
+  color: #829a94;
+}
+.cards b {
+  display: block;
+  margin: 18px 0 4px;
+  font-size: 16px;
+}
+i {
+  background: #dcf7ec;
+}
+.cards button:nth-child(2) i {
+  background: #eee9ff;
+  color: #7556b8;
+}
+.cards button:last-child i {
+  background: #fff0d7;
+  color: #a56321;
+}
+form {
+  padding: 11px 12px 11px 20px;
+  box-shadow: 0 6px 24px #1543350c;
+}
+form:focus-within {
+  border-color: #56ae99;
+}
+form input:not([hidden]) {
+  flex: 1;
+  min-width: 0;
+  outline: none;
+  font-size: 16px;
+}
+.send {
+  background: #107967;
+  color: white;
+  width: 44px;
+  height: 44px;
+}
+.send:hover {
+  background: #115449;
+  color: white;
+}
+label {
+  margin: 12px 6px 18px;
+  font-size: 13px;
+  gap: 5px;
+}
+.mine {
+  margin: 20px 0 18px auto;
+  width: fit-content;
+  background: #cef5e5;
+  padding: 12px 18px;
+  border-radius: 18px 18px 3px 18px;
+}
+article {
+  overflow-wrap: anywhere;
+}
+.bubble {
+  max-width: 85%;
+  border-top-left-radius: 3px;
+}
+details,
+section {
+  margin: 12px 0;
+}
+summary,
+a,
+.selected {
+  color: #087563;
+  font-weight: 600;
+}
+.bubble small {
+  color: #886628;
+}
+.analytics {
+  padding: 30px 0;
+  overflow-wrap: anywhere;
+}
+.analytics p {
+  margin: 8px 0;
+}
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+.mobile {
+  display: none;
+}
+@media (max-width: 760px) {
+  aside {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    box-shadow: 0 0 0 100vw #10282055;
+  }
+  .show,
+  .mobile {
+    display: flex;
+  }
+  header {
+    padding: 15px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+    margin-top: 18px;
+    gap: 8px;
+  }
+  .cards button {
+    padding: 12px;
+  }
+  .cards i {
+    float: left;
+    margin-right: 12px;
+  }
+  .cards b {
+    margin: 0;
+  }
+  .cards span {
+    font-size: 12px;
+  }
+  .welcome > svg {
+    height: 72px;
+  }
+  .bubble {
+    padding: 12px;
+  }
+}
